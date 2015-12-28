@@ -9,3 +9,7 @@
     1. add, delete, find function
 1. order module
     1. security sensitive
+
+##LOG
+* 2015.12.28 complete shopping cart module design and implement
+* ...
